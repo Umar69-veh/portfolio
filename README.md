@@ -66,3 +66,4 @@ vercel
 - The contact form is currently front-end only (shows a success state on submit).
   Connect it to a backend or a service like Formspree/EmailJS to actually send emails.
 - Colors, fonts, and animation tokens are defined in `tailwind.config.js` and `src/index.css`.
+# portfolio
