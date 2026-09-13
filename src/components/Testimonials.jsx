@@ -28,9 +28,17 @@ export default function Testimonials() {
             <Quote className="text-primary/40" size={32} />
             <p className="text-sm text-slate-300 mt-4 leading-relaxed italic">"{t.quote}"</p>
             <div className="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
-              <div className="w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white font-semibold text-sm">
-                {t.name.split(' ').map((n) => n[0]).join('')}
-              </div>
+              {t.avatar ? (
+                <img
+                  src={t.avatar}
+                  alt={t.name}
+                  className="w-11 h-11 rounded-full object-cover border-2 border-primary/30 shadow-md"
+                />
+              ) : (
+                <div className="w-11 h-11 rounded-full bg-brand-gradient flex items-center justify-center text-white font-semibold text-sm">
+                  {t.name.split(' ').map((n) => n[0]).join('')}
+                </div>
+              )}
               <div>
                 <p className="text-sm font-semibold text-white">{t.name}</p>
                 <p className="text-xs text-slate-500">{t.role}</p>

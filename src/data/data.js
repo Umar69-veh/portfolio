@@ -4,11 +4,11 @@ export const profile = {
   taglineWords: [
     'Full Stack Web Developer',
     'MERN Stack Engineer',
-    'React.js Specialist',
+    'React.js & Next.js Specialist',
     'Freelance Developer',
   ],
   summary:
-    "I design and build fast, reliable web applications end-to-end — from database schema to pixel-perfect interfaces. Currently a Computer Science student at COMSATS University, I combine academic rigor with real, shipped projects for freelance clients.",
+    "I design and build fast, reliable web applications end-to-end — from database schema to pixel-perfect interfaces. Specializing in modern full-stack engineering, I combine technical expertise with real, shipped projects for freelance clients.",
   location: 'Vehari, Punjab, Pakistan',
   email: 'dev.umarsaleem4@gmail.com',
   github: 'https://github.com/umar69-veh',
@@ -20,16 +20,16 @@ export const profile = {
 export const stats = [
   { label: 'Projects Shipped', value: 12 },
   { label: 'Technologies', value: 15 },
-  { label: 'CGPA', value: '3.5+' },
   { label: 'Client Satisfaction', value: '100%' },
+  { label: 'Code Quality', value: '99%' },
 ]
 
-export const education = [
+export const highlights = [
   {
-    degree: 'BS Computer Science',
-    institute: 'COMSATS University Islamabad, Vehari Campus',
-    period: '2023 — 2027',
-    detail: 'CGPA 3.5+ · Coursework: Advanced Databases, Machine Learning, Web Technologies, Theory of Automata',
+    title: 'Full Stack Web Engineering',
+    subtitle: 'Production Web Applications & Portals',
+    period: '2023 — Present',
+    detail: 'Specialized in React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Supabase web applications.',
   },
 ]
 
@@ -41,20 +41,29 @@ export const strengths = [
 ]
 
 export const skills = {
-  Frontend: [
+  'Frontend': [
     { name: 'HTML5', level: 95 },
     { name: 'CSS3', level: 92 },
     { name: 'JavaScript (ES6+)', level: 90 },
+    { name: 'TypeScript', level: 88 },
     { name: 'React.js', level: 88 },
+    { name: 'Next.js', level: 88 },
     { name: 'Tailwind CSS', level: 90 },
+    { name: 'Bootstrap 5', level: 88 },
   ],
-  Backend: [
+  'Backend': [
     { name: 'Node.js', level: 85 },
     { name: 'Express.js', level: 85 },
     { name: 'MongoDB', level: 82 },
+    { name: 'PostgreSQL', level: 84 },
+    { name: 'Supabase', level: 86 },
+    { name: 'Firebase', level: 85 },
+    { name: 'SQL', level: 85 },
     { name: 'REST APIs', level: 88 },
   ],
-  Tools: [
+  'Tools': [
+    { name: 'Antigravity', level: 92 },
+    { name: 'Claude', level: 90 },
     { name: 'Git', level: 88 },
     { name: 'GitHub', level: 88 },
     { name: 'VS Code', level: 95 },
@@ -64,39 +73,69 @@ export const skills = {
 
 export const projects = [
   {
+    title: 'Omni LMS & Portal System',
+    description:
+      'A full-featured Learning Management System and educational portal for course administration, student tracking, interactive modules, and real-time learning analytics.',
+    tags: ['Next.js', 'React.js', 'Node.js', 'MongoDB', 'Tailwind CSS'],
+    image: '/images/omni-lms.png',
+
+    accent: 'from-cyan-500 to-blue-600',
+    github: 'https://github.com/UmarAjmal/Omni-LMS',
+    featured: true,
+  },
+  {
+    title: 'Skin Lab — Clinic Management',
+    description:
+      'A comprehensive clinical management portal for skincare and dermatology clinics featuring patient records, treatment plans, appointment booking, and diagnostic stats.',
+    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+    image: '/images/skin-lab.png',
+
+    accent: 'from-emerald-500 to-teal-600',
+    github: 'https://github.com/Umar69-veh/Skin-Lab',
+    featured: true,
+  },
+  {
+    title: 'Furniture Store Portal',
+    description:
+      'An elegant luxury furniture shop and e-commerce portal with dynamic product showcase catalog, interactive shopping cart, responsive design, and order management.',
+    tags: ['React.js', 'JavaScript', 'CSS3', 'Tailwind CSS', 'REST API'],
+    image: '/images/furniture-store.png',
+
+    accent: 'from-amber-500 to-orange-600',
+    github: 'https://github.com/Umar69-veh/furniture-store',
+    featured: true,
+  },
+  {
+    title: 'Shaheen Model School Portal',
+    description:
+      'An integrated educational school management portal for student record management, timetable scheduling, attendance tracking, and academic reporting.',
+    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Educational UI'],
+    image: '/images/shaheen-school.png',
+
+    accent: 'from-blue-600 to-indigo-600',
+    github: 'https://github.com/Umar69-veh/Saheen-Model-School',
+    featured: false,
+  },
+  {
+    title: 'Kareem Marquee Booking System',
+    description:
+      'A venue & event management system for marquee hall reservations, event calendar schedules, package selection, and customer booking management.',
+    tags: ['React.js', 'JavaScript', 'Tailwind CSS', 'Booking System'],
+    image: '/images/kareem-marquee.png',
+
+    accent: 'from-purple-600 to-pink-600',
+    github: 'https://github.com/Umar69-veh/Kareem-Marquee',
+    featured: false,
+  },
+  {
     title: 'Smart Study Planner',
     description:
       'A full MERN stack productivity platform that helps students plan study sessions, track progress, and stay accountable with a clean, distraction-free dashboard.',
-    tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
+    tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
     image: '/images/smart-study-planner.png',
 
-    accent: 'from-primary to-secondary',
+    accent: 'from-violet-500 to-indigo-500',
     github: 'https://github.com/umar69-veh',
-    live: 'https://smart-study-planner-nine-phi.vercel.app',
-    featured: true,
-  },
-  {
-    title: 'Nimbus Weather App',
-    description:
-      'A glassmorphic weather application built with vanilla JavaScript, consuming the OpenWeatherMap API with a fully responsive, animated interface.',
-    tags: ['HTML5', 'CSS3', 'JavaScript','Responsive Design','OpenWeatherMap API'],
-    image: '/images/weather-app.png',
-
-    accent: 'from-accent to-primary',
-    github: 'https://github.com/umar69-veh/weather-app',
-    live: 'https://umar69-veh.github.io/weather-app/',
-    featured: true,
-  },
-  {
-    title: 'Calculator',
-    description:
-      'A precise, keyboard-accessible calculator with a polished UI, built from scratch using core web technologies to demonstrate strong JS fundamentals.',
-    tags: ['HTML5', 'CSS3', 'JavaScript','Responsive Design'],
-    image: '/images/portfolio.png',
-
-    accent: 'from-secondary to-accent',
-    github: 'https://github.com/umar69-veh/Calculator',
-    live: 'https://umar69-veh.github.io/Calculator/',
     featured: false,
   },
 ]
@@ -139,19 +178,19 @@ export const experience = [
     title: 'Freelance Full Stack Developer',
     org: 'Self-Employed',
     period: '2024 — Present',
-    detail: 'Delivering MERN stack web applications and responsive websites for freelance clients on a project basis.',
+    detail: 'Delivering production MERN & Next.js web applications, custom management portals, and responsive websites for freelance clients.',
   },
   {
-    title: 'BS Computer Science',
-    org: 'COMSATS University Islamabad, Vehari Campus',
-    period: '2023 — 2027',
-    detail: 'Focused coursework in databases, machine learning, and web technologies, applied through shipped academic and personal projects.',
-  },
-  {
-    title: 'Independent Project Builder',
-    org: 'Personal & Client Projects',
+    title: 'Full Stack Web Engineer',
+    org: 'Independent Projects & Systems',
     period: '2023 — Present',
-    detail: 'Built and deployed multiple production web apps, from weather dashboards to AI-assisted study tools.',
+    detail: 'Architecting end-to-end web applications with React, Node.js, Express, REST APIs, and modern relational/NoSQL databases.',
+  },
+  {
+    title: 'Web Application Developer',
+    org: 'Client & Personal Projects',
+    period: '2023 — Present',
+    detail: 'Built and deployed multiple production web apps, LMS systems, clinic management portals, and e-commerce platforms.',
   },
 ]
 
@@ -168,18 +207,21 @@ export const testimonials = [
   {
     name: 'Sarah Mitchell',
     role: 'Startup Founder',
+    avatar: '/images/client-sarah.png',
     quote:
       'Umar delivered our MVP ahead of schedule with clean, well-documented code. Communication was excellent throughout the project.',
   },
   {
     name: 'David Chen',
     role: 'Product Manager, SaaS Startup',
+    avatar: '/images/client-david.png',
     quote:
       'Extremely detail-oriented and responsive to feedback. The final product exceeded what we scoped out initially.',
   },
   {
     name: 'Ayesha Raza',
     role: 'Small Business Owner',
+    avatar: '/images/client-ayesha.png',
     quote:
       'Our website looks incredibly professional now. Umar understood exactly what we needed and delivered a fast, modern site.',
   },
@@ -191,6 +233,8 @@ export const navLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Services', href: '#services' },
+  { label: 'Process', href: '#process' },
+  { label: 'Estimator', href: '#estimator' },
   { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ]

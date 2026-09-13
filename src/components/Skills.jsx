@@ -27,7 +27,7 @@ export default function Skills() {
       <Reveal delay={0.15}>
         <div className="flex justify-center gap-2 mt-10 flex-wrap">
           {categories.map((cat) => {
-            const Icon = icons[cat]
+            const Icon = icons[cat] || Wrench
             return (
               <button
                 key={cat}

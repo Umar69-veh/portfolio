@@ -1,6 +1,6 @@
-import { GraduationCap, Target, Sparkles } from 'lucide-react'
+import { Award, Target, Sparkles } from 'lucide-react'
 import Reveal from './Reveal'
-import { profile, education, strengths } from '../data/data'
+import { profile, highlights, strengths } from '../data/data'
 
 export default function About() {
   return (
@@ -18,9 +18,7 @@ export default function About() {
 
           <Reveal delay={0.1}>
             <p className="mt-6 text-slate-400 leading-relaxed text-base sm:text-lg">
-              {profile.summary} My goal is to become a full-time full stack developer at a
-              product-driven company while continuing to take on freelance projects that
-              challenge me to build better software.
+              {profile.summary} I specialize in shipping modern full-stack web applications for clients worldwide, delivering clean code, fast turnaround, and intuitive user experiences.
             </p>
           </Reveal>
 
@@ -28,15 +26,15 @@ export default function About() {
             <div className="mt-8 card p-6">
               <div className="flex items-start gap-4">
                 <div className="w-11 h-11 rounded-xl bg-primary/15 flex items-center justify-center text-primary shrink-0">
-                  <GraduationCap size={20} />
+                  <Award size={20} />
                 </div>
                 <div>
-                  {education.map((e) => (
-                    <div key={e.degree}>
-                      <p className="font-semibold text-white">{e.degree}</p>
-                      <p className="text-sm text-slate-400 mt-0.5">{e.institute}</p>
-                      <p className="text-xs text-slate-500 mt-1 font-mono">{e.period}</p>
-                      <p className="text-sm text-slate-400 mt-2">{e.detail}</p>
+                  {highlights.map((h) => (
+                    <div key={h.title}>
+                      <p className="font-semibold text-white">{h.title}</p>
+                      <p className="text-sm text-slate-400 mt-0.5">{h.subtitle}</p>
+                      <p className="text-xs text-slate-500 mt-1 font-mono">{h.period}</p>
+                      <p className="text-sm text-slate-400 mt-2">{h.detail}</p>
                     </div>
                   ))}
                 </div>

@@ -22,7 +22,7 @@ export default function BackToTop() {
           whileTap={{ scale: 0.9 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="Back to top"
-          className="fixed bottom-7 right-6 z-40 w-12 h-12 rounded-full bg-brand-gradient shadow-glow flex items-center justify-center text-white"
+          className="fixed bottom-22 right-6 z-40 w-11 h-11 rounded-full bg-brand-gradient shadow-glow flex items-center justify-center text-white"
         >
           <ArrowUp size={20} />
         </motion.button>
