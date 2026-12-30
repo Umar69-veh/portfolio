@@ -23,7 +23,7 @@ export default function Loader({ show }) {
               animate={{ opacity: [0.4, 1, 0.4] }}
               transition={{ repeat: Infinity, duration: 1.6 }}
             >
-              Umar Farooq
+              Umar Saleem
             </motion.p>
           </div>
         </motion.div>
