@@ -1,4 +1,4 @@
-# Umar Farooq — Developer Portfolio
+# Umar Saleem — Developer Portfolio
 
 A premium, animated developer portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
