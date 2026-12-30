@@ -87,7 +87,7 @@ export const projects = [
     title: 'Skin Lab — Clinic Management',
     description:
       'A comprehensive clinical management portal for skincare and dermatology clinics featuring patient records, treatment plans, appointment booking, and diagnostic stats.',
-    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'Tailwind CSS'],
     image: '/images/skin-lab.png',
 
     accent: 'from-emerald-500 to-teal-600',
